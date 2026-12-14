@@ -15,11 +15,17 @@ from .CCDIK import Arm2D
 from .SVGEngine import SVGEngine
 
 try:
-    from .OfflineEngine import ClipRenderer, ClipMerger, AddAudioToVideo
+    from .OfflineEngine import ClipRenderer 
 except (ImportError, OSError):
     ClipRenderer = None
+    
+try:
+    from .OfflineEngine import ClipMerger, AddAudioToVideo
+except (ImportError, OSError):
     ClipMerger = None
     AddAudioToVideo = None
+
+
 
 try:
     from .GeometryFBO import Geom2DFBO, Geom3DFBO

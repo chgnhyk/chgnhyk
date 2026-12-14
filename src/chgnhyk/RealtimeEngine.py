@@ -115,7 +115,7 @@ class RealtimeEngine:
         self.resize_func = resize_func
 
     def setPressFunc(self, press_func:Callable):
-            self.press_func = press_func
+        self.press_func = press_func
 
     def addFBOPass(self, name: str, render_pass: Union[FBO], is_last = False):
         self.passes.append({
